@@ -6,7 +6,7 @@ Repository to host the project developed for 'some class', a fisrt year subject 
 
 An example report using markdown on Github. This documentation is writen using [Markdown](https://www.markdownguide.org/). Here is a [link to the basic syntax](https://www.markdownguide.org/basic-syntax), but an [extended syntax](https://www.markdownguide.org/extended-syntax/) is also available. If you're starting with Markdown, you may want to try a [Markdown Tutorial](https://www.markdowntutorial.com/) and read the [getting started](https://www.markdownguide.org/getting-started/) section.
 
-## Repository organization
+## Repository organization 
 
 _Please help reader navigate around describing how the repository is organized by providing links_
 * **Source code** is in the [src folder](src/).
